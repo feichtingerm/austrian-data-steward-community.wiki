@@ -13,14 +13,10 @@ _No meeting minutes added yet._
 ## Meeting template
 
 ```markdown
-## YYYY-MM-DD — Meeting title
+## YYYY-MM-DD - location
 
-- **Time and time zone:**
-- **Location / format:**
 - **Participants:**
-- **Facilitator:**
 - **Minute taker:**
-- **Status:** Draft / Reviewed
 
 ### Agenda
 
@@ -32,28 +28,4 @@ _No meeting minutes added yet._
 
 #### [Topic]
 
--
-
-### Decisions
-
--
-
-### Action items
-
-| Action | Owner | Due date | Status |
-| --- | --- | --- | --- |
-| [Task] | [Name] | YYYY-MM-DD | Open |
-
-### Open questions / next agenda
-
--
-
-### Resources and links
-
--
-
-### Next meeting
-
-- **Date and time:**
-- **Proposed topics:**
 ```
