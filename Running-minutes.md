@@ -2,7 +2,7 @@
 
 ## How to use this page
 
-For each meeting, copy the template below into **Meeting notes**, placing the newest meeting first. Replace the placeholders, record decisions and assign an owner and due date to each action. Review open actions at the next meeting.
+For each meeting, copy the template below into **Meeting notes**, placing the newest meeting first.
 
 ## Meeting notes
 
