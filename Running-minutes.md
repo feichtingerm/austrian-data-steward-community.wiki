@@ -50,6 +50,24 @@ Key motivations: 1. strategic exchange - community should be seen as a stakehold
 
 #### Discussion - Meeting Room 1
 
+What is currently missing that a community could provide?
+- Community: networking across institutions and cities, lowers communication barriers to reach out for help, sharing specialities or interests in certain topics, sharing fails/issues (shared trauma)
+
+What becomes possible when we work together rather than individually?
+- Saves time, less frustration (or at least share the frustration). Sharing some of the workload, doing less work from scratch, build on the work/expertise already done by others. Solutions can be more impactful if they are supported by the full community, has more weight behind it when bringing a solution to your institution, having a common voice.
+
+What would make this community worth being part of?
+- Saving time, get stuff done more easily. Also emotional support. It makes our jobs easier and better. The idea that this community will exist long-term.
+
+2-3 key motivations 
+1. Shared knowledge, create a network of expertise
+2. Sharing trauma/challenges, emotional aspects of the job
+3. Build something bigger and better on the joint force behind the community 
+
+Different perspectives and open questions
+- Q: How does this community relate to other similar initiatives? (National RDM exchange, Repository Management Network, etc.)
+- Different perspectives: Differences between institutions restricting collaboration between data stewards. How does that affect the community working together as a whole?
+
 Purpose statement: This community exists to maximize impact, make our job easier, and improve communication.
 
 #### Discussion - Meeting Room 2
