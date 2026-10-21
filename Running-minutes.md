@@ -31,14 +31,6 @@ Key motivations: 1. strategic exchange - community should be seen as a stakehold
 
 #### [Topic]
 
-
-
-### Agenda
-
-1. Review previous actions
-2. [Topic]
-3. Next steps
-
 ### Discussion notes
 
 #### Discussion - Meeting Room 1
@@ -96,3 +88,10 @@ test
 
 - **Participants:**
 - **Minute taker:**
+
+### Agenda
+
+1. Review previous actions
+2. [Topic]
+3. Next steps
+
