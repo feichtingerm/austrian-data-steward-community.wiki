@@ -65,7 +65,8 @@ Key motivations:
 Open Questions
 - 
 
-#### Notes Room 3:
+#### Discussion - Meeting Room 3:
+Key motivations:
 - Exchange Experiences
 - having a commmunity
 - Getting to know what everyone works one
