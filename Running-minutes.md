@@ -65,11 +65,6 @@ Key motivations:
 Open Questions
 - 
 
-
-
-
-test
-
 #### Notes Room 3:
 - Exchange Experiences
 - having a commmunity
@@ -78,6 +73,11 @@ test
 - get information about relevant workshops and courses
 - maybe those things in discoord
 - shared ressources, example for policies, guidance; shared templates, ...
+
+
+test
+
+
 
 -----------
 ```
