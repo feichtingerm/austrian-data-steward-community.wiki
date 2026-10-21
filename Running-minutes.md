@@ -45,7 +45,16 @@ For each meeting, copy the template below into **Meeting notes**, placing the ne
 
 ### Discussion notes
 
-#### [Topic]
+#### Discussion - Meeting Room 2
+
+Key motivations: 
+- domain-specific connections across institutions
+- problem management exchange (low-threshold), professional exchange (often data stewards)
+- efficient use of resources
+
+Open Questions
+- 
+
 
 ```
 
