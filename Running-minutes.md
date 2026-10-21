@@ -60,4 +60,11 @@ Open Questions
 
 test
 
-testD
+### Notes Room 3:
+- Exchange Experiences
+- having a commmunity
+- Getting to know what everyone works one
+- getting to know what data steward ship mean accross oraganistation
+- get information about relevant workshops and courses
+- maybe those things in discoord
+- shared ressources, example for policies, guidance; shared templates, ...
