@@ -115,7 +115,7 @@ Key motivations:
 
 Where we see problems:
 - not everyone uses discord
-    * to many different communication tools in use (yet another more)
+    * to many different communication tools in use (yet another one more)
     * if we want it to work we need to use it and we need to respond
 - lot of overlapping with other communities
     * what distinguishes us
