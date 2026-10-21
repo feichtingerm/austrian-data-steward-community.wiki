@@ -80,7 +80,13 @@ Key motivations:
 - shared ressources, example for policies, guidance; shared templates, ...
 
 
-
+#### Discussion - Meeting Room 6:
+Key motivations:
+- sounding board of like minded people => idea sharing 
+- topics to focus on which distinguishes as from other groups
+    * legal aspects , e.g. licenses, who owns the data, ...
+    * news about things that important e.g upcoming laws => live long learning
+    * internal training for new data stewards
 
 
 -----------
