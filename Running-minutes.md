@@ -52,6 +52,8 @@ Different perspectives and open questions
 
 Purpose statement: This community exists to maximize impact, make our job easier, and improve communication.
 
+---
+
 #### Discussion - Meeting Room 2
 
 Key motivations: 
