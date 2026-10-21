@@ -48,6 +48,10 @@ Key motivations: 1. strategic exchange - community should be seen as a stakehold
 
 ### Discussion notes
 
+#### Discussion - Meeting Room 1
+
+Purpose statement: This community exists to maximize impact, make our job easier, and improve communication.
+
 #### Discussion - Meeting Room 2
 
 Key motivations: 
