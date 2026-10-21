@@ -72,8 +72,18 @@ Key motivations:
 - maybe those things in discoord
 - shared ressources, example for policies, guidance; shared templates, ...
 
+Room 2:
+Key motivations: 
+- domain-specific connections across institutions
+- problem management exchange (low-threshold), professional exchange (often data stewards)
+- efficient use of resources
 
-test
+Open Questions and different Perspectives
+- Definition of the job of a data steward?
+- Soft skills and tools to restrict ones own work (expectation management)?
+
+
+This community exists to support national data stewards, psychohygiene, professional understanding and exchange.
 
 
 
