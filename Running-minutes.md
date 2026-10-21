@@ -96,11 +96,17 @@ Key motivations:
 
 #### Discussion -  Meeting Room 5
 Shared competencies
+
 Offers a quick way to connect with a lot of people
+
 long-term archiving of 3D models --> guidelines for repositories how to document certain objects
+
 long-term archiving in general, what are good recommendations that also work in practice
+
 base for further working groups that find together for specific tasks
+
 basic resource for research data management: how to build up a wiki/website for researchers
+
 defragmantation without centralized solutions
 
 --- 
