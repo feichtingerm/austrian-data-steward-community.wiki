@@ -24,11 +24,16 @@ For each meeting, copy the template below into **Meeting notes**, placing the ne
 15:55–16:00 – Wrap-up & Next Steps
 #### [Topic]
 
-
 ### Discussion notes
-#### Discussion - Meeting Room 4 (Elnaz, Lorenz, Karoline, Victoria, Monika)
 
-Key motivations: 1. strategic exchange - community should be seen as a stakeholder in future national (policy) discussions; 2. informal backup (e.g. data stewards in smaller organisations or in less-represented disciplines can ask someone for advice)
+
+2-3 key motivations:
+base for further working groups that find together for specific tasks
+Offers a quick way to connect with a lot of people
+basic resource for research data management
+
+This community exists because together we are stronger.
+This community exists for exchange of excellence on various RDM related topics.
 
 #### Discussion - Meeting Room 1
 
@@ -79,8 +84,15 @@ Key motivations:
 - maybe those things in discoord
 - shared ressources, example for policies, guidance; shared templates, ...
 
+---
 
-#### Discussion - Room 5
+#### Discussion - Meeting Room 4 (Elnaz, Lorenz, Karoline, Victoria, Monika)
+
+Key motivations: 1. strategic exchange - community should be seen as a stakeholder in future national (policy) discussions; 2. informal backup (e.g. data stewards in smaller organisations or in less-represented disciplines can ask someone for advice)
+
+--- 
+
+#### Discussion -  Meeting Room 5
 Shared competencies
 Offers a quick way to connect with a lot of people
 long-term archiving of 3D models --> guidelines for repositories how to document certain objects
@@ -89,13 +101,23 @@ base for further working groups that find together for specific tasks
 basic resource for research data management: how to build up a wiki/website for researchers
 defragmantation without centralized solutions
 
-2-3 key motivations:
-base for further working groups that find together for specific tasks
-Offers a quick way to connect with a lot of people
-basic resource for research data management
+--- 
 
-This community exists because together we are stronger.
-This community exists for exchange of excellence on various RDM related topics.
+#### Discussion -  Meeting Room 6
+Key motivations:
+- sounding board of like minded people => idea sahring 
+- topics to focus on which distinguishes as from other groups
+    * legal aspects , e.g. licences
+    * news about things that important e.g upcoming laws => live long learning
+    * internal training for new data stewards
+
+Where we see problems:
+- not everyone uses discord
+    * to many different communication tools in use (yet another more)
+    * if we want it to work we need to use it and we need to respond
+- lot of overlapping with other communities
+    * what distinguishes us
+
 
 
 -----------
