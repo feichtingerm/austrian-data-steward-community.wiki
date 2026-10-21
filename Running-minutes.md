@@ -22,6 +22,8 @@ For each meeting, copy the template below into **Meeting notes**, placing the ne
 15:30–15:55 – Discussion: Community Purpose
 
 15:55–16:00 – Wrap-up & Next Steps
+#### [Topic]
+
 
 ### Discussion notes
 
@@ -29,22 +31,7 @@ For each meeting, copy the template below into **Meeting notes**, placing the ne
 
 Key motivations: 1. strategic exchange - community should be seen as a stakeholder in future national (policy) discussions; 2. informal backup (e.g. data stewards in smaller organisations or in less-represented disciplines can ask someone for advice)
 
-#### [Topic]
 
-### Discussion notes
-
-#### Discussion - Meeting Room 2
-
-Key motivations: 
-- domain-specific connections across institutions
-- problem management exchange (low-threshold), professional exchange (often data stewards)
-- efficient use of resources
-
-Open Questions
-- 
-
-
-```
 
 #### Discussion - Meeting Room 1
 
@@ -68,6 +55,21 @@ Different perspectives and open questions
 
 Purpose statement: This community exists to maximize impact, make our job easier, and improve communication.
 
+#### Discussion - Meeting Room 2
+
+Key motivations: 
+- domain-specific connections across institutions
+- problem management exchange (low-threshold), professional exchange (often data stewards)
+- efficient use of resources
+
+Open Questions
+- 
+
+
+
+
+test
+
 #### Notes Room 3:
 - Exchange Experiences
 - having a commmunity
@@ -78,7 +80,7 @@ Purpose statement: This community exists to maximize impact, make our job easier
 - shared ressources, example for policies, guidance; shared templates, ...
 
 -----------
-
+```
 ## Meeting template
 
 ```markdown
