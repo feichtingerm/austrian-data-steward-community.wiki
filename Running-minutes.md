@@ -33,6 +33,19 @@ Key motivations: 1. strategic exchange - community should be seen as a stakehold
 
 ### Discussion notes
 
+#### Discussion - Meeting Room 2
+
+Key motivations: 
+- domain-specific connections across institutions
+- problem management exchange (low-threshold), professional exchange (often data stewards)
+- efficient use of resources
+
+Open Questions
+- 
+
+
+```
+
 #### Discussion - Meeting Room 1
 
 What is currently missing that a community could provide?
@@ -54,21 +67,6 @@ Different perspectives and open questions
 - Different perspectives: Differences between institutions restricting collaboration between data stewards. How does that affect the community working together as a whole?
 
 Purpose statement: This community exists to maximize impact, make our job easier, and improve communication.
-
-#### Discussion - Meeting Room 2
-
-Key motivations: 
-- domain-specific connections across institutions
-- problem management exchange (low-threshold), professional exchange (often data stewards)
-- efficient use of resources
-
-Open Questions
-- 
-
-
-```
-
-test
 
 #### Notes Room 3:
 - Exchange Experiences
