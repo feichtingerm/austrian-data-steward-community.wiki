@@ -25,20 +25,13 @@ For each meeting, copy the template below into **Meeting notes**, placing the ne
 
 ### Discussion notes
 
-#### Group Elnaz, Lorenz, Karoline, Victoria, Monika
+#### Room 4: Elnaz, Lorenz, Karoline, Victoria, Monika
 
 Key motivations: 1. strategic exchange - community should be seen as a stakeholder in future national (policy) discussions; 2. informal backup (e.g. data stewards in smaller organisations or in less-represented disciplines can ask someone for advice)
 
 #### [Topic]
 
 
-## Meeting template
-
-```markdown
-## YYYY-MM-DD - location
-
-- **Participants:**
-- **Minute taker:**
 
 ### Agenda
 
@@ -85,7 +78,7 @@ Open Questions
 
 test
 
-### Notes Room 3:
+#### Notes Room 3:
 - Exchange Experiences
 - having a commmunity
 - Getting to know what everyone works one
@@ -93,3 +86,13 @@ test
 - get information about relevant workshops and courses
 - maybe those things in discoord
 - shared ressources, example for policies, guidance; shared templates, ...
+
+-----------
+
+## Meeting template
+
+```markdown
+## YYYY-MM-DD - location
+
+- **Participants:**
+- **Minute taker:**
