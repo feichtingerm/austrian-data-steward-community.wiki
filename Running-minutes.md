@@ -26,12 +26,9 @@ For each meeting, copy the template below into **Meeting notes**, placing the ne
 
 
 ### Discussion notes
-
-#### Room 4: Elnaz, Lorenz, Karoline, Victoria, Monika
+#### Discussion - Meeting Room 4 (Elnaz, Lorenz, Karoline, Victoria, Monika)
 
 Key motivations: 1. strategic exchange - community should be seen as a stakeholder in future national (policy) discussions; 2. informal backup (e.g. data stewards in smaller organisations or in less-represented disciplines can ask someone for advice)
-
-
 
 #### Discussion - Meeting Room 1
 
