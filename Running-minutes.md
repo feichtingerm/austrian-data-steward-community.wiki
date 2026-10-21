@@ -8,7 +8,7 @@ For each meeting, copy the template below into **Meeting notes**, placing the ne
 
 ## YYYY-MM-DD - location
 
-- **Participants:** Michael, Simone, Franziska
+- **Participants:** Michael, Simone, Franziska, Monika
 - **Minute taker:**
 
 ### Agenda
